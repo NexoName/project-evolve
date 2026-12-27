@@ -3,149 +3,178 @@
 ## 1. Product identity
 
 **Name:** Project Evolve (working title; the public name may change before launch).
-**Tagline:** *Small steps. Real change.*
-**One-line pitch:** A story-driven RPG where each chapter gives you one short real-world challenge that moves your real life forward.
+**Tagline:** *Small steps. Real progress.*
+**One-line pitch:** A clean daily self-improvement app with a small story and light RPG progression. Each chapter gives you one short real-world task.
 
-Project Evolve is not a habit tracker with a story skin. It is a narrative game whose "levels" are real actions. The player is the hero of a story, and the story only advances when something small and real happens outside the screen. The screen rewards the action with story, character progress and a sense of meaning.
+Project Evolve is a **practical tool first**. The story and the game numbers exist to make the tool worth returning to. The player opens the app, reads for two minutes, does one small real thing, records it, and moves on with their day.
 
-**Identity pillars**
+**What it is:** a daily task and reflection app, wrapped in a short grounded story, with simple experience points and a streak that is kind.
+**What it is not:** a fantasy game, a mood dashboard, a badge collection, a habit tracker with a skin, a therapy app.
 
-| Pillar | What it means in the product |
-| --- | --- |
-| **Story first** | Every challenge is motivated by a character and a place the player cares about. Rewards are narrative (a lamp, a keepsake, a line of dialogue), not only numbers. |
-| **Small enough for a hard day** | No challenge takes more than 10 minutes. Every challenge has a 2-minute version that still counts as a full chapter completion. |
-| **Kind by design** | No punishment for missed days. No countdown timers that create panic. No guilt copy. The story waits for the player. |
-| **Quiet and premium** | Warm lamp-lit art direction, careful typography, short text, fast screens, no noise. It should feel like a book you can hold, not a feed. |
-| **Honest about scope** | It is a game of reflection and small actions. It does not diagnose, treat or claim to fix mental health conditions. |
+## 2. Design principles (binding)
 
-**Name of the player role inside stories:** the player is "the Lighter" — a lantern keeper. New journeys can give the player a new role, because roles come from journey data.
+These principles settle design arguments. The design correction of Phase 0 made them mandatory.
 
-## 2. Positioning
+| # | Principle | What it means in the product |
+| --- | --- | --- |
+| 1 | **80% application, 20% RPG** | Most of the screen is plain, useful and quiet. Game parts are small: an XP bar, a level, a streak number, chapter progress. |
+| 2 | **Restrained dark interface** | Near-black neutral surfaces, one muted accent colour, 1px borders, small spacing rhythm. No glow, no neon, no particles, no heavy gradients, no clutter. |
+| 3 | **Usable without decoration** | Every screen must still look good and work fully if all illustrations and animations are removed. Art is optional. |
+| 4 | **Plain words** | No fantasy vocabulary in the interface (`docs/phase-0/README.md` glossary is the full word list). Buttons say what they do. |
+| 5 | **Honest writing** | No generic motivational lines, no fake drama. Story text sounds like a real person talking. |
+| 6 | **Progress over points** | Numbers support real progress: one task done, chapter complete, XP gained. No badges for tapping, no counters that mean nothing, no stat walls. |
+| 7 | **Kind by design** | No punishment for missed days. No countdown pressure. No guilt copy. The story waits for the player. |
+| 8 | **One job per screen** | Every screen has a practical purpose and one primary action. If a screen has no job, it is removed. |
+| 9 | **Utility first on mobile** | Fits 360×640. Fast on 2 GB Android phones. Works offline. Thumb-reachable primary buttons. |
 
-**Category:** interactive self-development story / narrative micro-challenge game.
+**Reference class:** popular self-improvement apps on Google Play that pair a plain daily tracker with a light RPG progression layer (for example Solo Leveling-inspired habit apps). We take one idea from them: a thin layer of levels and experience can make a practical routine more engaging. We copy nothing else: no branding, names, ranks, characters, artwork, colours, interface layouts or text. Our progression uses plain words: Level, XP, Momentum, Notes.
 
-**Competitive frame (what we are different from):**
+**What "premium" means here:** not a price. It means consistent spacing and type, one accent colour used well, no ads, no dark patterns, no noisy notifications, and content that respects the reader's time. Budget is zero, so premium comes from restraint, not assets.
+
+## 3. Positioning
+
+**Category:** self-improvement app with daily real-world tasks and a short interactive story.
 
 | Alternative | Its strength | Its weakness | How Project Evolve differs |
 | --- | --- | --- | --- |
-| Habit trackers (Streaks, Habitica, Loop) | Clear tracking, daily structure | Repetitive checklists, weak emotional pull, streak shame | Story gives meaning to each action. Missed days do not punish. |
-| Self-help courses | Real method, depth | Long, dry, feels like homework, no delight | Delivered as a 5-minute narrative chapter per day. |
-| Text adventures / choice games | Pull and immersion | Nothing changes outside the app | Each chapter has a real-world effect that feeds the story. |
-| Productivity timers (Pomodoro apps) | Practical | No motivation story | The timer, if needed, is a tool inside a challenge, not the product. |
+| Habit trackers | Clear tracking, daily structure | Repetitive checklists, weak pull, streak shame | One meaningful task per day with a reason to do it. Missed days do not punish. |
+| RPG habit apps (Solo Leveling-inspired) | Strong progression pull | Often noisy, stat-heavy, hyped, fantasy-brands the user | Calm and plain. Progression is small and quiet. The story is real life. |
+| Self-help courses | Real method, depth | Long, dry, feels like homework | Five minutes a day as a short story with a task. |
+| Productivity timers | Practical | No reason to return tomorrow | The timer is a helper inside a task, not the product. |
 
-**Positioning statement:** For people who keep planning to do something important but never start, Project Evolve is a quiet, story-driven mobile game that turns one small real-world step per day into a journey they want to finish — unlike habit trackers, it gives every action a story and never punishes a missed day.
+**Positioning statement:** For adults who keep planning to do something important but never start, Project Evolve is a quiet daily app that turns one small real-world step per day into a short story and a little progress — it gives action a reason without noise, fantasy or guilt.
 
-**What "premium" means here:** not a price. It means consistent art direction, one clear voice, considered motion, no ads, no dark patterns, no noisy notifications, and content that respects the reader's time. Budget is zero, so premium is achieved with typography, colour, layout, a few custom SVG illustrations and strong writing — not expensive assets.
-
-## 3. Target audience
+## 4. Target audience
 
 **Primary audience**
 
 - Adults 18–40 who recognise "I keep putting things off" as a real problem for them.
 - Android phone users, often on low-end or mid-range devices (2 GB RAM class).
-- People who like games, reading, or self-improvement content, but dislike "hustle culture" and streak shaming.
+- People who want a clean tool, not a game with a story bolted on.
 - People with limited time and energy, including people having a difficult week.
 
 **Secondary audience**
 
-- Teens 15+ who want a light way to start small habits (content is safe for this group; app store age rating should reflect "mild themes", no ads, no data collection).
-- English-speaking first-release market. The content format supports translation later (all user-facing text in content files).
+- Teens 15+ who want a light way to start (safe content for this group; no ads, no data collection).
+- English-speaking first-release market. All story and task text lives in content files, so translation is possible later.
 
-**User mindsets (design for all four):**
+**User mindsets**
 
 | Mindset | State | Design answer |
 | --- | --- | --- |
-| The tired starter | Wants to change, has no energy today | Gentle path, 2 minutes, story still advances |
-| The perfectionist | Wants to do it "properly", so starts nothing | "Enough" framing in challenges and story |
-| The returning lapsed user | Felt bad after missing days, came back anyway | No loss message, warm return copy, bonus "Welcome back" XP |
-| The player | Enjoys games and story | Choices, lamps, keepsakes, character sheet, level titles |
+| The tired starter | Wants to change, has no energy today | Quick step, 2 minutes, story still advances |
+| The perfectionist | Wants to do it "properly", so starts nothing | "Enough" theme in the story and task text; the app never asks for proof |
+| The returning user | Felt bad after a gap, came back anyway | No loss message, plain warm copy, +10 XP "Welcome back" |
+| The quiet optimizer | Enjoys clean tools and small numbers | Compact stats on Today and You; nothing else |
 
-**Explicitly not our audience (Phase 1):** people in crisis who need professional support; the app must not present itself as a substitute. A calm notice in Settings and onboarding says the app is for reflection and small actions, not medical care.
+**Not our audience in Phase 1:** people in crisis who need professional support. Onboarding and Settings state in plain words that the app is not therapy or medical care.
 
-## 4. Problems solved
+## 5. Problems solved
 
-1. **Starting is the hard part.** Procrastination is mostly a start problem. Challenges are tiny by design ("the first two minutes", "one sentence"), so starting is cheap.
-2. **Motivation fades.** Habit tools assume discipline. Story creates pull: the player wants to know what happens next and what Tock will say.
-3. **Self-improvement feels like homework.** A story with a companion, a place and a goal turns tasks into plot.
-4. **Shame after failure.** Most streak systems punish a gap and the user quits. Project Evolve makes a gap a story beat (chapter 6 is literally about returning), not a failure.
-5. **Too much choice.** Each day has one story chapter, one challenge with two paths, one optional reflection. No dashboards of goals.
-6. **Privacy worry.** No account, no cloud, no analytics. The player's reflections stay on their phone.
+1. **Starting is the hard part.** Tasks are tiny by design ("the first two minutes", "one sentence"), so starting is cheap.
+2. **Motivation fades.** A short story with a person the player likes creates pull: the player wants to see what happens on Saturday.
+3. **Self-improvement feels like homework.** One readable chapter with a task and a human voice turns a chore into a habit with a reason.
+4. **Shame after failure.** Most streak systems punish a gap and the user quits. Project Evolve makes the return a story beat (chapter 6) and gives rest days.
+5. **Too much choice.** Each day: one chapter, one task with two versions, one optional reflection, one optional bonus task.
+6. **Privacy worry.** No account, no cloud, no analytics. Reflections stay on the device.
+7. **Noise in existing apps.** No ads, no badges, no confetti, no notifications that guilt-trip.
 
-## 5. Core gameplay and self-improvement loop
+## 6. Core loop
 
 **The daily loop (about 5–12 minutes):**
 
-1. **Open the app → Today screen.** Shows today's mission, a one-line scene teaser, current Momentum, XP progress bar, and the main button **Continue the story**.
-2. **Story chapter (2–4 min, read-only mostly).** 8–14 short nodes: scene text, a companion line, one real choice with 2–3 options that changes the dialogue reply and sets a flag the story later remembers, and a challenge node.
-3. **Real-world challenge (2–10 min).** The chapter stops inside the story and asks the player to do something real. The challenge screen shows the goal, two paths (**Gentle**, **Stretch**), optional steps and a **Mark as done** button. A countdown timer is offered, never forced. Leaving the app is expected and fine; state is saved.
-4. **Return → mark done → story resumes.** The story reacts to the action: Tock sees that the lamp is lit. A reward screen grants XP, a lamp and (sometimes) a keepsake.
-5. **Reflection (optional, 1–2 min).** One question about the action. The answer is stored on-device and shown back in the profile. Saving gives XP. Skipping gives no penalty.
-6. **Chapter closes.** Chapter n+1 unlocks at the next local midnight ("The next page opens tomorrow"). A small card invites the player to come back.
-7. **Next calendar day:** step 1 again. If the previous day's challenge was completed, Momentum increases.
+1. **Open the app → Today.** Shows today's chapter and task state, a small XP bar and Momentum. One primary button: **Continue the chapter** (or **Start today's task** if the chapter is read).
+2. **Chapter (2–3 minutes).** 8–12 short nodes: scene narration, Nora's lines, one spoken choice with 2–3 replies, then the task.
+3. **Real-world task (2–10 minutes).** The screen states the goal, two versions (**Quick step**, **Full step**), steps, a "Done when" line and an optional timer. **Mark as done** is the only primary button. Leaving the app is expected. **I can't do it now** returns without penalty and the task stays open.
+4. **Return → mark done → chapter closes.** The reward screen shows the chapter complete, XP gained, a level-up line if crossed, and Nora's **Note** for the day.
+5. **Reflection (optional, 1–2 minutes).** One question. Saved on the device and readable in You. +15 XP. Skipping has no penalty.
+6. **Done for today.** The next chapter opens at the next local midnight. Today shows "Next chapter opens tomorrow" and offers a Bonus task.
+7. **Next day:** step 1 again. If the previous day had a completed task, Momentum increases.
 
 **The self-improvement loop underneath:**
 
-> Story gives a reason → the reason produces a tiny real action → the action is noticed and rewarded → the reward gives a sense of progress and curiosity → curiosity brings the player back tomorrow.
+> A grounded story gives a reason → the reason produces one small real action → the action is marked and rewarded → progress shows clearly → the story makes the player want to return tomorrow.
 
-The mechanics are chosen to match evidence-informed practice, in plain terms: shrink the task, define a small finished result, remove one distraction cue before working, allow "good enough", plan a return after a gap. The app describes these as *story themes*, not clinical advice.
+The story themes follow simple, practical ideas: shrink the task, define a small finish, pick a time, park one distraction, accept "good enough", return after a gap by doing one small thing. The app presents these as story themes, not clinical advice.
 
-**The "one screen, one verb" rule.** Every screen has exactly one primary action. Today → *Continue the story*. Chapter → *Reveal the challenge* / *Mark as done*. Reward → *Continue*. This keeps the app usable on small, slow phones and easy for a solo developer to maintain.
+**Two retention drivers, both honest:**
 
-## 6. What success looks like (product metrics without tracking)
+| Driver | How it works |
+| --- | --- |
+| **Curiosity** | Each chapter ends on a small open question ("Does the back room open on Saturday?"). The next chapter opens tomorrow. |
+| **Progress** | XP and level, chapter progress (3 of 7), Momentum and its best value. All of it reflects real actions only. |
 
-Phase 1 has no analytics. Success is judged qualitatively in testing and, later, by optional anonymous opt-in counters (Phase 3 at the earliest). Phase 1 proxies:
+## 7. What success looks like
 
-- A tester can finish onboarding in under 60 seconds without help.
-- A tester completes chapter 1, including challenge, in under 12 minutes.
-- The app opens under 3 seconds on a 2 GB Android device, cold, from home screen.
-- The full 7-day journey can be completed offline after first load.
-- A tester can miss a day without seeing any negative wording.
+Phase 1 has no analytics. Success is judged in testing by these proxies:
 
-## 7. Monetization (later, optional, never at the cost of the initial experience)
+- A tester finishes onboarding in under 45 seconds without help.
+- A tester completes chapter 1 including the task in under 12 minutes.
+- A tester can say what the app is for and what to do next, without reading a tutorial.
+- A tester can miss a day and sees no negative wording.
+- The app opens under 2.5 seconds cold on a 2 GB Android device.
+- The full seven-chapter story works offline after first load.
+- Removing all icons beyond navigation still leaves every screen complete and readable.
+
+## 8. Looks-like / does-not-look-like (review test)
+
+A new screen passes review only if both columns are true.
+
+| Looks like | Does not look like |
+| --- | --- |
+| A calm task on Today: one heading, one card, one primary button | A dashboard with six cards and three counters |
+| A reading screen: title, short paragraphs, a speaker label | A visual novel with a large illustration and character portrait |
+| A reward: a check icon, "Chapter complete", "+60 XP", one note | Confetti, glow bursts, fanfare, chests, coins, rarity colours |
+| A profile: level, XP, Momentum, chapters, notes | A trophy wall with 40 badges and daily quest counters |
+| Dark neutral surfaces with one amber accent | Blue neon, scan lines, glowing borders, glassmorphism |
+| Plain words: "Today's task", "Continue", "Mark as done" | "Quest", "Questline", "Rank up", "Enter the dungeon" |
+
+## 9. Monetization (later, optional, never at the cost of the initial experience)
 
 **Hard rules:** no advertisements in the initial version; no ads ever in the core story; no paid streak repair; no loot boxes; no selling data; no energy timers or paywalls in the middle of a chapter.
 
-Options, in the order we would consider them:
-
 | Option | What the user buys | Feasibility without a backend | Risk |
 | --- | --- | --- | --- |
-| **Supporter tip** | Voluntary donation through an external page (for example Ko-fi) | High — just a link in Settings | Low revenue; no gate |
-| **Supporter Pack** (recommended first paid item) | Cosmetic lamp themes, 4 extra sigils, a "thank you" page in the credits | High — unlock via a simple license code checked offline, or by store purchase later | Code sharing; low value; keep price low (one-time) |
-| **Extra story journeys** | New 7-day journeys, for example focus, boundaries, starting hard conversations | Medium — needs a lightweight entitlement check | Content production is the real cost. Keep journey 1 free forever. |
-| **Optional cloud backup / cross-device sync** | Backup of save file, restore on new phone | Low without a backend — needs a small free-tier server or a third-party BaaS; contradicts "zero budget" only if it grows | Privacy claims change. Only add with clear opt-in and a new privacy note. |
-| **Localized editions** | Same app, more languages | High for content, no backend | Translation quality; community help possible |
+| **Supporter tip** | Voluntary donation through an external page (for example Ko-fi) | High — a link in Settings | Low revenue; no gate |
+| **Supporter Pack** (recommended first paid item) | A few extra interface themes and a thank-you page in the credits | High — an offline license code, or a store wrapper later | Code sharing; low value; keep price low and one-time |
+| **Extra stories** | New 7-day stories (focus, boundaries, starting hard conversations) | Medium — needs a lightweight entitlement check | Content production is the real cost. Story 1 stays free forever. |
+| **Optional cloud backup** | Backup of the save file, restore on a new phone | Low without a backend | Privacy claims change. Only with clear opt-in and a new privacy note. |
 
-**Recommended approach:** finish the free experience first. Then add the Supporter Pack and extra journeys as one-time purchases, sold through a store wrapper or a simple web license page. Never interrupt a chapter with a payment ask. Nothing in Phase 1 needs a payment path.
+**Recommended approach:** finish the free experience first. Then add the Supporter Pack and extra stories as one-time purchases. Never interrupt a chapter with a payment ask. Nothing in Phase 1 needs a payment path.
 
-## 8. Major risks
+## 10. Major risks
 
 | # | Risk | Likelihood | Impact | Mitigation |
 | --- | --- | --- | --- | --- |
-| 1 | **Scope creep** — solo developer adds sync, social, analytics, many journeys | High | High | Phase 1 acceptance criteria in `development-roadmap.md` are the contract. New ideas go to a "Later" list. |
-| 2 | **Content quality** — AI-written story feels flat or preachy | Medium | High | Follow `story-design.md` voice rules. One companion with a clear voice. Short lines. Every chapter reviewed against the checklist. |
-| 3 | **Self-reported progress lets the story be "cheated"** | Medium | Low | Accepted by design. Kindness is the priority. No verification, no accusations. |
-| 4 | **Low-end performance** — SVG bloat, heavy animations, large JSON | Medium | Medium | Performance budget in `technical-architecture.md` §8. System fonts, CSS/SVG art only, small chapter files loaded lazily. |
-| 5 | **iOS Safari PWA limits** — smaller storage quota, storage eviction, no install prompt | Medium | Medium | Export/import save file (Phase 2). Save state is small (< 100 KB). Warn iOS users about storage and offer export. |
-| 6 | **Data loss on a device** (cleared browser data) | Medium | Medium | Export/import file, clear note in Settings. Later: optional cloud backup. |
-| 7 | **Service worker serves stale content** | Medium | Medium | Versioned cache, `skipWaiting` with an in-app "New version ready" prompt. |
-| 8 | **Health-claim or legal risk** — app sounds like therapy | Low | High | No medical claims anywhere. Onboarding and Settings notices. Challenges are everyday tasks, not symptom treatment. |
-| 9 | **Streak mechanics still feel like pressure** | Low | Medium | Copy rules: no "at risk" language, no red. Momentum is shown as a small streak of warmth, not a score to protect. |
-| 10 | **Accessibility regressions** during frequent UI edits | Medium | Medium | Accessibility checklist in the definition of done; large base type; high contrast; manual screen-reader pass each phase. |
-| 11 | **Free host limits or policy change** (GitHub Pages) | Low | Low | Static site, no vendor lock-in. Redeploy elsewhere in minutes. |
-| 12 | **Solo developer knowledge gaps** in PWA caching | Medium | Low | Keep the service worker small and hand-written with one strategy per file type. |
+| 1 | **Over-gamified feel** — the app drifts back into a fantasy dashboard | Medium | High | Binding design principles §2; looks-like review test §8; Phase 1 "do not build" list; design review checklist |
+| 2 | **Scope creep** — solo developer adds sync, social, analytics, many stories | High | High | Phase 1 acceptance criteria are the contract. New ideas go to a "Later" list. |
+| 3 | **Story feels flat or preachy** | Medium | High | Grounded story rules in `story-design.md` §14. No aphorisms in the narrator's voice. Every chapter read aloud before approval. |
+| 4 | **Progression still feels like pressure** | Low | Medium | Copy rules: no "at risk" language, no red, no loss notifications. Momentum is one calm line of text. |
+| 5 | **Self-reported progress lets the story be "cheated"** | Medium | Low | Accepted by design. Kindness first. No verification, no accusations. |
+| 6 | **Low-end performance** | Medium | Medium | Performance budget in `technical-architecture.md` §8. No framework, no web fonts, no raster art, few icons. |
+| 7 | **iOS storage eviction** | Medium | Medium | Export/import save file (Phase 2). Save is small (< 40 KB). Short note for iPhone users in Settings. |
+| 8 | **Data loss on device** | Medium | Medium | Export/import file, plain note in Settings. Later: optional cloud backup. |
+| 9 | **Stale cached content** after an update | Medium | Medium | Versioned cache and an in-app "New version ready" toast. |
+| 10 | **Health-claim or legal risk** | Low | High | No medical claims anywhere. Onboarding note. Tasks are everyday actions. |
+| 11 | **AI-looking writing** (generic motivation, fake depth) | Medium | Medium | Voice rules; concrete nouns and actions; no "journey of the soul" language; a human read-aloud check |
+| 12 | **Accessibility regressions** | Medium | Medium | Accessibility checklist in the definition of done; manual screen-reader pass each phase |
+| 13 | **Free host limits** | Low | Low | Static site, no lock-in. Redeploy elsewhere in minutes. |
 
-## 9. Product principles (use these to settle arguments)
+## 11. Product rules for settling arguments
 
 1. If a feature makes a hard day harder, it is wrong.
 2. If a feature hides the story behind a timer, a payment or a notification, it is wrong.
 3. If a feature needs a server in Phase 1, it waits.
 4. If the player has to read more than three short paragraphs before acting, cut text.
-5. If the interface could belong to any app, use the lantern world to make it belong to this one.
+5. If a screen is mostly decoration, remove the decoration. Check the looks-like test.
 6. Never write copy that blames, warns, or counts failures.
+7. Never add a number the player cannot act on.
 
-## 10. Brand voice
+## 12. Brand voice
 
-- **Warm, calm, plain.** Short sentences. No exclamation marks in system copy. No "crush it", "grind", "you failed".
-- **Tock** (the companion) speaks in short lines, often using one image per line: a lamp, a tick, a path.
-- **System copy** is quieter than Tock. Buttons are verbs: "Mark as done", "Open the chapter", "Save reflection".
-- **Forbidden words in copy:** "streak lost", "don't break the chain", "punishment", "fail", "lazy", "should", "discipline", "therapy". Use: "Momentum paused", "return", "small step", "enough", "take your time".
+- **Plain, warm, specific.** Short sentences. Concrete nouns and verbs.
+- **Nora** (the story's companion) sounds like a real person: a bit tired, a bit funny, never a life coach. She talks about cups of tea, boxes, chairs and time.
+- **System copy** is quieter than Nora. Buttons are verbs: "Mark as done", "Open the chapter", "Save reflection".
+- **Forbidden words in copy:** "streak lost", "don't break the chain", "punish", "fail", "lazy", "should", "discipline", "therapy", "quest", "rank", "dungeon", "legend". Use: "Momentum paused", "return", "small step", "enough", "take your time".
+- **No emoji** in story text, buttons, or system copy. No exclamation marks in system copy.
+- **No generic motivation:** no "believe in yourself", "you've got this", "one day or day one", "your future self will thank you". If a line could sit on any motivational poster, delete it.
