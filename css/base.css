@@ -105,6 +105,13 @@ a {
   outline-offset: 2px;
 }
 
+/* Screen headings receive focus for screen readers on route and step changes.
+   They are not controls, so they do not draw a focus ring. */
+#app h1:focus,
+#app h1:focus-visible {
+  outline: none;
+}
+
 ::selection {
   background: var(--accent-tint);
 }

@@ -7,7 +7,7 @@ import { icon } from '../icons.js';
 import { MAX_NAME_LENGTH } from '../rules.js';
 import { S } from '../strings.js';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.0.2';
 const clone = (v) => JSON.parse(JSON.stringify(v));
 
 function segmented(group, options, current, label) {
@@ -233,5 +233,5 @@ export async function render({ root }) {
   }
 
   paint();
-  return { appbar: 'Settings', back: '#/you', tabs: false };
+  return { appbar: '', back: '#/you', tabs: false };
 }

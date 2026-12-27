@@ -1,7 +1,7 @@
 // Service worker: precache the app shell and the whole story for offline use.
 // Bump APP_VERSION when a cached file changes. The new worker waits until the player taps Reload.
 
-const APP_VERSION = '1.0.1';
+const APP_VERSION = '1.0.2';
 const CACHE = 'evolve-v' + APP_VERSION;
 
 const SHELL = [

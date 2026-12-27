@@ -31,7 +31,7 @@ export async function render({ root }) {
     '<h1>You</h1>' +
     (name ? '<p class="you-name">' + ui.esc(name) + '</p>' : '') +
     xpBlock(save) +
-    momentumBlock(save, today) +
+    momentumBlock(save, today, { showRest: false }) +
     '<p class="meta you-rest">Rest days: ' + save.momentum.restDays + '</p>' +
     '<div class="section"><h2>Story</h2>' + chapterSegments(done, total) + '</div>' +
     '<div class="section"><h2>Notes</h2>' + notesHtml + '</div>' +

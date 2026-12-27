@@ -3,7 +3,6 @@
 /* Today */
 
 .today-screen h1 {
-  font-size: var(--text-2xl);
   margin-bottom: 20px;
 }
 
@@ -49,8 +48,7 @@
 }
 
 .onboarding-screen h1 {
-  font-size: var(--text-2xl);
-  line-height: 1.2;
+  line-height: 1.25;
   margin-bottom: 12px;
 }
 
@@ -117,7 +115,6 @@
 /* You */
 
 .you-screen h1 {
-  font-size: var(--text-2xl);
   margin-bottom: 4px;
 }
 

@@ -50,6 +50,7 @@ function paintEnd(root, view, chapterTitle) {
     (view.lines && view.lines.length ? '<div class="story-blocks">' + view.lines.map((l) => '<p class="story-text">' + ui.esc(l) + '</p>').join('') + '</div>' : '') +
     '<dl class="end-stats">' +
     '<div><dt>Chapters</dt><dd>' + view.chaptersDone + ' of ' + view.totalChapters + '</dd></div>' +
+    '<div><dt>Level</dt><dd>' + view.level + ' · ' + ui.esc(view.levelTitle) + '</dd></div>' +
     '<div><dt>Total XP</dt><dd>' + num(view.xp) + '</dd></div>' +
     '<div><dt>Momentum</dt><dd>' + view.momentum + '</dd></div>' +
     '<div><dt>Best</dt><dd>' + view.best + '</dd></div>' +

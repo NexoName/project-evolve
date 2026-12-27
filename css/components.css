@@ -404,7 +404,7 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--text-3);
 }
 
 /* ---- Story reading ---- */
@@ -753,6 +753,10 @@
   color: var(--text);
 }
 
+.end-stats > div:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 /* ---- Toast ---- */
 
 .toast-root {
@@ -835,7 +839,7 @@
 .sheet {
   width: 100%;
   max-width: var(--content-max);
-  max-height: 85dvh;
+  max-height: 80dvh;
   overflow-y: auto;
   background: var(--surface-2);
   border: 1px solid var(--line-strong);
@@ -958,7 +962,7 @@
 
 .complete-line {
   font-size: var(--text-sm);
-  color: var(--accent);
+  color: var(--text-2);
   margin-top: 6px;
 }
 

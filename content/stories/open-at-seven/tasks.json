@@ -132,7 +132,7 @@
       "quick": {
         "label": "Quick step",
         "summary": "Make one plain piece",
-        "minutes": 5,
+        "minutes": 3,
         "steps": [
           "Choose the smallest piece: a paragraph, a reply, one shelf.",
           "Do it to \"good enough\", not perfect.",
@@ -152,7 +152,7 @@
       }
     },
     "doneWhen": "A good-enough piece exists and you have stopped.",
-    "timer": { "offered": true, "minutes": { "quick": 5, "full": 10 } },
+    "timer": { "offered": true, "minutes": { "quick": 3, "full": 10 } },
     "safety": "Do not send anything personal or sensitive to another person as part of this game."
   },
   "oas-t6-one-thing-back": {
@@ -194,10 +194,10 @@
       "quick": {
         "label": "Quick step",
         "summary": "Move it to done enough",
-        "minutes": 5,
+        "minutes": 3,
         "steps": [
           "Open the task.",
-          "Set a 5-minute timer.",
+          "Set a 3-minute timer.",
           "Move it to \"done enough\" for today."
         ]
       },
@@ -214,7 +214,7 @@
       }
     },
     "doneWhen": "The task moved forward today, and you decided where it stands.",
-    "timer": { "offered": true, "minutes": { "quick": 5, "full": 10 } },
+    "timer": { "offered": true, "minutes": { "quick": 3, "full": 10 } },
     "safety": null
   }
 }

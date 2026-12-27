@@ -264,7 +264,7 @@ Flags are story-scoped (`stories["open-at-seven"].flags`). Replaying a done chap
 | --- | --- |
 | Goal | Make or send a "good enough" version of the smallest piece of your task. |
 | Why | Perfect is the thing that keeps it unfinished. Enough is yours. |
-| Quick step · 5 min | 1. Choose the smallest piece: a paragraph, a reply, one shelf. 2. Do it to "good enough", not perfect. 3. Stop when the timer rings, even if you could do more. |
+| Quick step · 3 min | 1. Choose the smallest piece: a paragraph, a reply, one shelf. 2. Do it to "good enough", not perfect. 3. Stop when the timer rings, even if you could do more. |
 | Full step · 10 min | Do the quick steps. Then put the piece where it belongs: send it, save it, place it. |
 | Done when | A good-enough piece exists and you have stopped. |
 | Timer | Offered at 5 or 10 minutes. |
@@ -375,7 +375,7 @@ If a flag is missing (chapter skipped by a data change), that line is not shown.
 | --- | --- |
 | Goal | Take your task, or its next visible step, forward today, and decide where it stands. |
 | Why | The week is not about finishing everything. It is about not leaving it where it was. |
-| Quick step · 5 min | 1. Open the task. 2. Set a 5-minute timer. 3. Move it to "done enough" for today. |
+| Quick step · 3 min | 1. Open the task. 2. Set a 3-minute timer. 3. Move it to "done enough" for today. |
 | Full step · 10 min | Choose the next step up and finish it, or stop at 10 minutes. Both are enough. |
 | Done when | The task moved forward today, and you decided where it stands. |
 | Timer | Offered at 5 or 10 minutes. |

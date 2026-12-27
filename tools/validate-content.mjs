@@ -301,10 +301,16 @@ for (const entry of (manifest && manifest.stories) || []) {
       continue;
     }
     const { quick, full } = task.paths;
-    // Story 1 uses 2-3 minute quick steps for most tasks and 5-minute quick steps for chapters 5 and 7.
-    if (!(quick.minutes >= 2 && quick.minutes <= 5)) fail(where + ': quick minutes must be 2-5');
-    if (!(full.minutes >= 5 && full.minutes <= 10)) fail(where + ': full minutes must be 5-10');
+    // Every Quick step takes 2-3 minutes (game-systems C-1). Every Full step takes 5-10 minutes.
+    if (!Number.isFinite(quick.minutes) || !(quick.minutes >= 2 && quick.minutes <= 3)) fail(where + ': quick minutes must be 2-3');
+    if (!Number.isFinite(full.minutes) || !(full.minutes >= 5 && full.minutes <= 10)) fail(where + ': full minutes must be 5-10');
     if (quick.minutes > full.minutes) fail(where + ': quick minutes must not exceed full minutes');
+    // The optional timer must offer the same durations as the two paths.
+    if (task.timer && task.timer.offered) {
+      const tm = task.timer.minutes || {};
+      if (tm.quick !== quick.minutes) fail(where + ': timer.minutes.quick (' + tm.quick + ') must equal quick minutes (' + quick.minutes + ')');
+      if (tm.full !== full.minutes) fail(where + ': timer.minutes.full (' + tm.full + ') must equal full minutes (' + full.minutes + ')');
+    }
     for (const [name, p] of [['quick', quick], ['full', full]]) {
       if (!Array.isArray(p.steps) || p.steps.length === 0) fail(where + ': ' + name + ' needs steps');
       let stepWords = 0;

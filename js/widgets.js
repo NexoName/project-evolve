@@ -15,14 +15,14 @@ export function xpBlock(save) {
   );
 }
 
-export function momentumBlock(save, today) {
+export function momentumBlock(save, today, { showRest = true } = {}) {
   const m = save.momentum;
   const paused = isMomentumPaused(m, today);
   const dots = momentumDots(m.count);
   let dotHtml = '';
   for (let i = 0; i < 7; i += 1) dotHtml += '<span class="dot' + (i < dots ? ' dot-on' : '') + '"></span>';
   const text = paused ? S.today.momentumPaused : 'Momentum ' + m.count + ' · Best ' + m.best;
-  const meta = paused ? '<span class="meta">Best ' + m.best + '</span>' : (m.restDays > 0 ? '<span class="meta">' + esc(m.restDays === 1 ? S.today.restDayOne : m.restDays + ' ' + S.today.restDays) + '</span>' : '');
+  const meta = paused ? '<span class="meta">Best ' + m.best + '</span>' : (showRest && m.restDays > 0 ? '<span class="meta">' + esc(m.restDays === 1 ? S.today.restDayOne : m.restDays + ' ' + S.today.restDays) + '</span>' : '');
   const explain = !paused && m.best <= 1 ? '<p class="helper">' + esc(S.today.momentumExplained) + '</p>' : '';
   return (
     '<div class="momentum-block">' +

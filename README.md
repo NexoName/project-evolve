@@ -20,7 +20,7 @@ The service worker needs `localhost` or HTTPS. Use `http://localhost:8080`, not 
 
 ```bash
 node tools/validate-content.mjs   # content schema, references, durations, word counts
-node --test tests/*.test.mjs      # rules and engine tests (or: npm test)
+node --test tests/*.test.mjs      # rules, engine and QA regression tests (or: npm test)
 ```
 
 Both must exit 0 before a release.
@@ -74,7 +74,7 @@ js/screens/ onboarding, today, story, chapter, task, reflection, reward, profile
 content/    manifest, bonus tasks, stories/open-at-seven/*
 assets/icons/  four app icon PNGs
 tools/      serve.mjs, validate-content.mjs, gen-icons.mjs
-tests/      rules.test.mjs, engine.test.mjs
+tests/      rules.test.mjs, engine.test.mjs, qa.test.mjs
 docs/phase-0/  planning package (product, systems, story, design, architecture, roadmap)
 ```
 
@@ -101,3 +101,5 @@ All user data (name, reflections, progress) stays on the device. The app makes n
 - Export/import save is Phase 2.
 - No notifications, accounts, sync or analytics.
 - The XP totals in `game-systems.md` G-24 were corrected in Phase 1 to match the XP table: a perfect 7-day run earns 675 XP (Level 4); a quick-only run without reflections earns 500 XP (Level 4).
+- Every Quick step takes 2–3 minutes and every Full step 5–10 minutes. The content validator enforces both limits and checks that the optional timer offers the same minutes.
+- Phase 1.1 QA covered the seven-day story with simulated local dates, date changes (forward and backward), duplicate-reward protection, rest days and missed days, a genuine offline reload through the service worker, and 360px/320px layout, touch targets and 130% text scaling. The QA was automated and browser-based (Chromium); it was not run on a physical Android device.
