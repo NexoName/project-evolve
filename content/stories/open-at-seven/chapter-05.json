@@ -1,0 +1,135 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 5,
+  "contentVersion": 1,
+  "title": "Good Enough to Open",
+  "nodes": [
+    {
+      "id": "oas-c5-01",
+      "type": "scene",
+      "lines": [
+        "Friday. The shop is warm. The Reading Room door is open, and the room looks like a room. The window is clean. The shelves are done. Nora has printed new labels for the back room shelf. She holds one up to the light."
+      ]
+    },
+    {
+      "id": "oas-c5-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "The A is crooked."
+      ]
+    },
+    {
+      "id": "oas-c5-03",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I noticed it this morning. I keep noticing it."
+      ]
+    },
+    {
+      "id": "oas-c5-04",
+      "type": "scene",
+      "lines": [
+        "It is slightly crooked. It is the only crooked thing in the room. She peels one corner up to take it off."
+      ]
+    },
+    {
+      "id": "oas-c5-05",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I printed them twice. The first set had the wrong font."
+      ]
+    },
+    {
+      "id": "oas-c5-06",
+      "type": "choice",
+      "prompt": "What do you say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "It's a bookshop, not an exam. It's good enough.",
+          "flag": { "name": "ch5", "value": "enough" },
+          "reply": [
+            "Fine. Good enough."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Redo it if it bothers you.",
+          "flag": { "name": "ch5", "value": "again" },
+          "reply": [
+            "I could. I could redo the whole sign after it. And then it's nine o'clock."
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Would anyone notice the A?",
+          "flag": { "name": "ch5", "value": "notice" },
+          "reply": [
+            "No. Nobody's going to notice the A."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c5-07",
+      "type": "scene",
+      "lines": [
+        "The label goes back on the shelf. She steps back to look at it."
+      ]
+    },
+    {
+      "id": "oas-c5-08",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I don't know why the A matters so much."
+      ]
+    },
+    {
+      "id": "oas-c5-09",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Here's a question for you. Where have you been holding out for perfect this week? Just do the plain version of that. The one you'd hand to a friend."
+      ]
+    },
+    {
+      "id": "oas-c5-10",
+      "type": "task",
+      "taskId": "oas-t5-good-enough"
+    },
+    {
+      "id": "oas-c5-11",
+      "type": "scene",
+      "lines": [
+        "The crooked label stays on the shelf. Nora puts the kettle on and writes her line in the notebook."
+      ]
+    },
+    {
+      "id": "oas-c5-12",
+      "type": "reward",
+      "note": "oas-note-5",
+      "lines": []
+    },
+    {
+      "id": "oas-c5-13",
+      "type": "reflection",
+      "prompts": [
+        "What did \"good enough\" feel like next to perfect?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c5-14",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Tomorrow. I'll come in early. That's the plan. The plan is early."
+      ]
+    }
+  ]
+}

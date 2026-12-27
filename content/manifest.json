@@ -1,0 +1,14 @@
+{
+  "contentVersion": 1,
+  "defaultStory": "open-at-seven",
+  "stories": [
+    {
+      "id": "open-at-seven",
+      "title": "Open at Seven",
+      "subtitle": "A seven-day story about starting.",
+      "path": "stories/open-at-seven/story.json",
+      "chapters": 7,
+      "minutesPerChapter": 8
+    }
+  ]
+}

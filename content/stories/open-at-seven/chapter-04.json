@@ -1,0 +1,142 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 4,
+  "contentVersion": 1,
+  "title": "The Phone Goes in the Drawer",
+  "nodes": [
+    {
+      "id": "oas-c4-01",
+      "type": "scene",
+      "lines": [
+        "Thursday, half six. The shop is closed now. Two shelves are cleared. Nora has moved one stack of books. The back room smells of dust and rain. Then her phone buzzes on the counter."
+      ]
+    },
+    {
+      "id": "oas-c4-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "One look. Then I'll start."
+      ]
+    },
+    {
+      "id": "oas-c4-03",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I've moved one stack. The other stack is looking at me."
+      ]
+    },
+    {
+      "id": "oas-c4-04",
+      "type": "scene",
+      "lines": [
+        "She stands by the shelf with the phone face up in her hand."
+      ]
+    },
+    {
+      "id": "oas-c4-05",
+      "type": "choice",
+      "prompt": "What do you say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "You've said that before.",
+          "flag": { "name": "ch4", "value": "honest" },
+          "reply": [
+            "I have. The phone is very good at one look."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Put it in the till drawer. Ten minutes, then you can have it back.",
+          "flag": { "name": "ch4", "value": "drawer" },
+          "reply": [
+            "It can stay in there, actually."
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Leave it out. Just ignore it.",
+          "flag": { "name": "ch4", "value": "ignore" },
+          "reply": [
+            "Ignore it? Have you met me? Fine. The drawer it is."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c4-06",
+      "type": "scene",
+      "lines": [
+        "She turns the phone over and puts it in the till drawer. The drawer shuts with a small click."
+      ]
+    },
+    {
+      "id": "oas-c4-07",
+      "type": "scene",
+      "lines": [
+        "Ten minutes later the timer rings. Nora looks up from the shelf, surprised."
+      ]
+    },
+    {
+      "id": "oas-c4-08",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "That was ten minutes? It felt like ten minutes."
+      ]
+    },
+    {
+      "id": "oas-c4-09",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Huh. Okay."
+      ]
+    },
+    {
+      "id": "oas-c4-10",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Okay. Your turn. What's the loudest thing near you when you're supposed to be doing this?"
+      ]
+    },
+    {
+      "id": "oas-c4-11",
+      "type": "task",
+      "taskId": "oas-t4-one-distraction"
+    },
+    {
+      "id": "oas-c4-12",
+      "type": "scene",
+      "lines": [
+        "In the shop, a phone buzzes inside the till drawer. Nobody gets up. Nora writes her line in the notebook."
+      ]
+    },
+    {
+      "id": "oas-c4-13",
+      "type": "reward",
+      "note": "oas-note-4",
+      "lines": []
+    },
+    {
+      "id": "oas-c4-14",
+      "type": "reflection",
+      "prompts": [
+        "Which distraction is the loudest, and what does it give you?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c4-15",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Tomorrow. The labels and the window. And I'm saying this now: it does not have to be perfect."
+      ]
+    }
+  ]
+}

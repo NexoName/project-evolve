@@ -77,7 +77,7 @@ All must be true to close Phase 1.
 6. A reflection with at least one non-space character saves (+15 XP once); a reflection of spaces cannot be saved; skipping a reflection has no penalty.
 7. Chapter n+1 shows "Next chapter opens tomorrow" on the same local date as chapter n was completed, and opens on the next local date. Nothing ever re-locks.
 8. After a gap of one day with no rest day: on next completion Momentum shows 1, "Best" is preserved, no red, no negative copy, +10 Welcome back XP once. With one rest day: it is used, Momentum continues, and a toast explains it.
-9. A perfect 7-day run with reflections and full steps shows 815 XP and Level 5 on the end card. A quick-only, no-reflection run shows 505 XP and Level 4.
+9. A perfect 7-day run with reflections and full steps shows 675 XP and Level 4 on the end card. A quick-only, no-reflection run shows 500 XP and Level 4. (Corrected in Phase 1 to match the XP table in `game-systems.md`.)
 10. Chapter 7 end card shows: "Open at Seven — complete", chapters 7 of 7, total XP, Momentum and Best. Nora's echo lines cover the player's six earlier choices (at least one line per completed chapter). The final reflection prompts appear. The story stays marked complete.
 
 **Design direction (restraint)**

@@ -40,7 +40,7 @@ The game layer is deliberately small. Every number the player sees must connect 
 - **G-21** XP is never subtracted. No action in the app lowers XP.
 - **G-22** Chapter XP is granted at the moment the task is marked done, so the reward screen can show it.
 - **G-23** Reflection XP is granted when the reflection is saved. Editing and re-saving does not grant XP again.
-- **G-24** A perfect 7-day run with reflections and full steps earns 815 XP: 6 × 105 + 195 + 25 + 25. Level 5 starts at 700 XP, so the player finishes the story at Level 5, part-way into Level 6. A player who uses only quick steps and no reflections earns 505 XP and finishes at Level 4. No path can leave the player below Level 4 after the story.
+- **G-24** A perfect 7-day run with reflections and full steps earns 675 XP: 7 × 75 (full step + reflection) + 100 (ending) + 25 + 25 (Momentum 3 and 7). Level 5 starts at 700 XP, so the player finishes the story at Level 4, 25 XP short of Level 5. A player who uses only quick steps and no reflections earns 500 XP: 7 × 50 + 100 + 25 + 25, and also finishes at Level 4. No path can leave the player below Level 4 after the story. (Corrected in Phase 1: the earlier totals of 815 and 505 did not match the XP table.)
 
 ### 3.1 Level table
 

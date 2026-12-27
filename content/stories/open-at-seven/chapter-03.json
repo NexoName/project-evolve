@@ -1,0 +1,128 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 3,
+  "contentVersion": 1,
+  "title": "Which Day, Which Time",
+  "nodes": [
+    {
+      "id": "oas-c3-01",
+      "type": "scene",
+      "lines": [
+        "Wednesday. The shop is quiet. Rain is on the window again. Nora has a stack of index cards by the till. She is writing \"This week\" on one. She looks at it and laughs."
+      ]
+    },
+    {
+      "id": "oas-c3-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I'll do the shelves sometime this week. That's what I keep saying. 'Sometime this week.'"
+      ]
+    },
+    {
+      "id": "oas-c3-03",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "What would finished even look like? The whole room? The sign? All of it?"
+      ]
+    },
+    {
+      "id": "oas-c3-04",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I keep making cards. The cards are very neat."
+      ]
+    },
+    {
+      "id": "oas-c3-05",
+      "type": "scene",
+      "lines": [
+        "She flips through the stack. Some cards are older than others."
+      ]
+    },
+    {
+      "id": "oas-c3-06",
+      "type": "choice",
+      "speaker": "Nora",
+      "prompt": "Go on. What would finished look like?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Two shelves, Thursday at 6:30.",
+          "flag": { "name": "ch3", "value": "window" },
+          "reply": [
+            "Specific. I can argue with 'this week'. I can't argue with Thursday."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "As much as you can, soon.",
+          "flag": { "name": "ch3", "value": "soon" },
+          "reply": [
+            "This one's from April. It says 'As much as I can, soon.'"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "What do you think?",
+          "flag": { "name": "ch3", "value": "ask" },
+          "reply": [
+            "I think you know. Say it out loud. I'll write it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c3-07",
+      "type": "scene",
+      "lines": [
+        "She writes it on a fresh card and tapes it to the till: Thursday, 6:30. Top two shelves."
+      ]
+    },
+    {
+      "id": "oas-c3-08",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Your turn. Pick ten minutes, and pick what 'done' looks like. One visible thing. Not the whole room."
+      ]
+    },
+    {
+      "id": "oas-c3-09",
+      "type": "task",
+      "taskId": "oas-t3-time-and-finish"
+    },
+    {
+      "id": "oas-c3-10",
+      "type": "scene",
+      "lines": [
+        "When you look up, Nora is putting the first stack of books on the floor next to the shelves. She writes her line in the notebook."
+      ]
+    },
+    {
+      "id": "oas-c3-11",
+      "type": "reward",
+      "note": "oas-note-3",
+      "lines": []
+    },
+    {
+      "id": "oas-c3-12",
+      "type": "reflection",
+      "prompts": [
+        "What would \"finished\" look like, in one sentence?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c3-13",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Thursday, half six. Don't let me stand in the doorway looking at it."
+      ]
+    }
+  ]
+}

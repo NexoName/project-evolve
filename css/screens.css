@@ -1,0 +1,151 @@
+/* Screen-specific layout. */
+
+/* Today */
+
+.today-screen h1 {
+  font-size: var(--text-2xl);
+  margin-bottom: 20px;
+}
+
+.today-screen .xp-block {
+  margin-bottom: 16px;
+}
+
+.today-screen .momentum-block {
+  margin-bottom: 24px;
+}
+
+.upgrade-link {
+  margin-top: 16px;
+}
+
+/* Story */
+
+.story-head {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.story-head h2 {
+  font-size: var(--text-lg);
+}
+
+/* Reader */
+
+.reader-screen h1 {
+  margin-bottom: 12px;
+}
+
+.reader-screen .chapter-progress-wrap {
+  margin-bottom: 24px;
+}
+
+/* Onboarding */
+
+.onboarding-screen {
+  padding-top: 8px;
+}
+
+.onboarding-screen h1 {
+  font-size: var(--text-2xl);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.onboarding-screen .note-card {
+  margin-bottom: 24px;
+}
+
+.onboarding-screen .lead {
+  margin-bottom: 4px;
+}
+
+/* Task */
+
+.task-screen h1 {
+  font-size: var(--text-xl);
+  margin-bottom: 8px;
+}
+
+.task-screen > .stack {
+  margin-top: 16px;
+}
+
+/* Reflection */
+
+.reflection-screen h1 {
+  font-size: var(--text-lg);
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.reflection-screen .stack {
+  margin-top: 16px;
+}
+
+/* Reward */
+
+.reward-screen h1 {
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.reward-screen .note-card {
+  margin-top: 24px;
+  text-align: left;
+}
+
+.reward-screen .stack {
+  margin-top: 24px;
+}
+
+/* End card */
+
+.end-screen h1 {
+  font-size: var(--text-2xl);
+  line-height: 1.2;
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+
+.end-screen .overline {
+  margin-top: 8px;
+}
+
+/* You */
+
+.you-screen h1 {
+  font-size: var(--text-2xl);
+  margin-bottom: 4px;
+}
+
+.you-name {
+  font-size: var(--text-md);
+  color: var(--text-2);
+  margin-bottom: 20px;
+}
+
+.you-screen > .xp-block {
+  margin-bottom: 16px;
+}
+
+.you-rest {
+  margin-top: 10px;
+}
+
+/* Settings */
+
+.settings-screen h1 {
+  margin-bottom: 24px;
+}
+
+.settings-screen .btn-danger {
+  margin-top: 8px;
+}
+
+/* Toast sits above the tab bar when tabs are visible. */
+body.has-tabs .toast-root {
+  bottom: calc(var(--tabbar-h) + 12px + env(safe-area-inset-bottom));
+}

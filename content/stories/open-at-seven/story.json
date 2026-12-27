@@ -1,0 +1,103 @@
+{
+  "id": "open-at-seven",
+  "contentVersion": 1,
+  "title": "Open at Seven",
+  "subtitle": "Seven days. Fern Street Books, Monday to Saturday.",
+  "goalId": "procrastination",
+  "companion": { "id": "nora", "name": "Nora" },
+  "chapters": [
+    {
+      "number": 1,
+      "id": "ch1",
+      "title": "Right After This Cup",
+      "file": "chapter-01.json",
+      "teaser": "Monday. Nora has a sign to hang. It has been waiting three weeks.",
+      "xp": 50
+    },
+    {
+      "number": 2,
+      "id": "ch2",
+      "title": "Two Minutes Is a Real Amount of Time",
+      "file": "chapter-02.json",
+      "teaser": "The back room is fuller than it looks.",
+      "xp": 50
+    },
+    {
+      "number": 3,
+      "id": "ch3",
+      "title": "Which Day, Which Time",
+      "file": "chapter-03.json",
+      "teaser": "Wednesday. Nora has a stack of index cards by the till.",
+      "xp": 50
+    },
+    {
+      "number": 4,
+      "id": "ch4",
+      "title": "The Phone Goes in the Drawer",
+      "file": "chapter-04.json",
+      "teaser": "Thursday. Two shelves are cleared. Then her phone buzzes.",
+      "xp": 50
+    },
+    {
+      "number": 5,
+      "id": "ch5",
+      "title": "Good Enough to Open",
+      "file": "chapter-05.json",
+      "teaser": "Friday. The window is clean. One letter on a label is crooked.",
+      "xp": 50
+    },
+    {
+      "number": 6,
+      "id": "ch6",
+      "title": "Four O'Clock on Saturday",
+      "file": "chapter-06.json",
+      "teaser": "Saturday, four o'clock. Not everything went to plan.",
+      "xp": 50
+    },
+    {
+      "number": 7,
+      "id": "ch7",
+      "title": "Open at Seven",
+      "file": "chapter-07.json",
+      "teaser": "Ten to seven. Six chairs. One crooked A.",
+      "xp": 50
+    }
+  ],
+  "notes": [
+    {
+      "id": "oas-note-1",
+      "chapter": 1,
+      "text": "Monday. Someone else said it out loud, so I can too: I've been putting this off."
+    },
+    {
+      "id": "oas-note-2",
+      "chapter": 2,
+      "text": "Tuesday. One box. The room is the same size, but it looks different from the door."
+    },
+    {
+      "id": "oas-note-3",
+      "chapter": 3,
+      "text": "Wednesday. A time and a finish line. Thursday, 6:30. Two shelves."
+    },
+    {
+      "id": "oas-note-4",
+      "chapter": 4,
+      "text": "Thursday. The phone went in the till drawer. Ten minutes felt like ten minutes."
+    },
+    {
+      "id": "oas-note-5",
+      "chapter": 5,
+      "text": "Friday. Good enough went up on the wall. The A is crooked. I've left it."
+    },
+    {
+      "id": "oas-note-6",
+      "chapter": 6,
+      "text": "Saturday, four o'clock. Not every day goes to plan. We put the chairs out anyway."
+    },
+    {
+      "id": "oas-note-7",
+      "chapter": 7,
+      "text": "Saturday, seven. Six people came. None of them asked if we were ready."
+    }
+  ]
+}

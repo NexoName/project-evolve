@@ -1,0 +1,112 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 6,
+  "contentVersion": 1,
+  "title": "Four O'Clock on Saturday",
+  "nodes": [
+    {
+      "id": "oas-c6-01",
+      "type": "scene",
+      "lines": [
+        "Saturday, four o'clock. The back room is half finished. Six chairs are still stacked in the hallway. The poster is rolled up by the door. Nora is sitting on the step outside."
+      ]
+    },
+    {
+      "id": "oas-c6-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Today got away from me. I had it in my head that I'd be done by lunch. I wasn't done by lunch."
+      ]
+    },
+    {
+      "id": "oas-c6-03",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Maybe we just don't do this week. We could try again next Saturday."
+      ]
+    },
+    {
+      "id": "oas-c6-04",
+      "type": "choice",
+      "prompt": "What do you say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Then let's not. But we can put out the chairs.",
+          "flag": { "name": "ch6", "value": "chairs" },
+          "reply": [
+            "Just the chairs? All right. Just the chairs."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "We can do the whole room in three hours if we rush.",
+          "flag": { "name": "ch6", "value": "rush" },
+          "reply": [
+            "We can't. I can do one thing. Tell me the one thing."
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Is it worth doing at all?",
+          "flag": { "name": "ch6", "value": "doubt" },
+          "reply": [
+            "I've asked myself that for a year. I'm tired of my own answer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c6-05",
+      "type": "scene",
+      "lines": [
+        "You put out the chairs. Nora tapes up the poster and fills the kettle. It is not everything. It is the things that matter by seven."
+      ]
+    },
+    {
+      "id": "oas-c6-06",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "And you. You've dropped something this week, or you've missed a day, I don't know. You don't have to make up for it. Just do one small thing on it. Today's thing."
+      ]
+    },
+    {
+      "id": "oas-c6-07",
+      "type": "task",
+      "taskId": "oas-t6-one-thing-back"
+    },
+    {
+      "id": "oas-c6-08",
+      "type": "scene",
+      "lines": [
+        "The room has six chairs and a poster. Nora looks at it for a second, then writes her line in the notebook."
+      ]
+    },
+    {
+      "id": "oas-c6-09",
+      "type": "reward",
+      "note": "oas-note-6",
+      "lines": []
+    },
+    {
+      "id": "oas-c6-10",
+      "type": "reflection",
+      "prompts": [
+        "What made it hard to come back? What made it easy just now?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c6-11",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Go home and eat something. Come back at seven."
+      ]
+    }
+  ]
+}

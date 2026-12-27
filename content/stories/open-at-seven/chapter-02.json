@@ -1,0 +1,129 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 2,
+  "contentVersion": 1,
+  "title": "Two Minutes Is a Real Amount of Time",
+  "nodes": [
+    {
+      "id": "oas-c2-01",
+      "type": "scene",
+      "lines": [
+        "The back room is fuller than it looks from the shop. A tall shelf. Three boxes. A window with rain still on it. Nora stands in the doorway and looks at all of it at once."
+      ]
+    },
+    {
+      "id": "oas-c2-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I thought I knew where to start."
+      ]
+    },
+    {
+      "id": "oas-c2-03",
+      "type": "scene",
+      "lines": [
+        "She sits down on the chair by the door."
+      ]
+    },
+    {
+      "id": "oas-c2-04",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Two minutes is nothing, though.",
+        "All right. Two minutes. If it goes badly, it's only two minutes."
+      ]
+    },
+    {
+      "id": "oas-c2-05",
+      "type": "scene",
+      "lines": [
+        "She sets a timer on her phone, picks up the box nearest her feet and moves it onto the low shelf. The timer rings. The room looks almost the same. It also looks different from the door."
+      ]
+    },
+    {
+      "id": "oas-c2-06",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "That's one box. Huh."
+      ]
+    },
+    {
+      "id": "oas-c2-07",
+      "type": "choice",
+      "speaker": "Nora",
+      "prompt": "How do people start things? I've forgotten. You do it.",
+      "options": [
+        {
+          "id": "a",
+          "label": "Small. Something you can't fail at.",
+          "flag": { "name": "ch2", "value": "small" },
+          "reply": [
+            "Two minutes. One box. Okay. I can do that, probably."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Just dive in and do the whole room.",
+          "flag": { "name": "ch2", "value": "all" },
+          "reply": [
+            "All of it? I think 'all of it' is why I've done none of it."
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Think about it for a bit first, then start.",
+          "flag": { "name": "ch2", "value": "think" },
+          "reply": [
+            "I've done a lot of that. The chair by the window knows me well."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c2-08",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Your turn. Two minutes. That thing you wrote down. Just... open it."
+      ]
+    },
+    {
+      "id": "oas-c2-09",
+      "type": "task",
+      "taskId": "oas-t2-two-minutes"
+    },
+    {
+      "id": "oas-c2-10",
+      "type": "scene",
+      "lines": [
+        "When your timer rings, Nora has one shelf cleared. She writes a line in the notebook."
+      ]
+    },
+    {
+      "id": "oas-c2-11",
+      "type": "reward",
+      "note": "oas-note-2",
+      "lines": []
+    },
+    {
+      "id": "oas-c2-12",
+      "type": "reflection",
+      "prompts": [
+        "What happened in the two minutes that you did not expect?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c2-13",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Same time tomorrow? The shelves next. Two minutes of them, anyway."
+      ]
+    }
+  ]
+}

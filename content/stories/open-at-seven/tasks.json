@@ -1,0 +1,220 @@
+{
+  "oas-t1-name-the-task": {
+    "title": "Name the task",
+    "goal": "Choose one task you keep putting off and write it in one sentence.",
+    "why": "A task on paper is easier to start than a task in your head.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Open, write, read",
+        "minutes": 2,
+        "steps": [
+          "Open your notes app, or take a real card.",
+          "Write: \"I have been putting off ___.\"",
+          "Read it once."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Add the first small part",
+        "minutes": 5,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "Then add: \"The first small part is ___.\"",
+          "Read both lines once. Stop there."
+        ]
+      }
+    },
+    "doneWhen": "One task is written in one sentence.",
+    "timer": { "offered": true, "minutes": { "quick": 2, "full": 5 } },
+    "safety": null
+  },
+  "oas-t2-two-minutes": {
+    "title": "Open it for two minutes",
+    "goal": "Do the first two minutes of the task you wrote down.",
+    "why": "Starting is the hardest two minutes. After that it is just a task.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Set a timer and open it",
+        "minutes": 2,
+        "steps": [
+          "Set a timer for 2 minutes.",
+          "Open the task: the file, the page, the app, the draft.",
+          "Do the first visible action until it rings.",
+          "Stop. That counts."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Open it and stay a bit",
+        "minutes": 8,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "When it rings, stop or keep going for up to 6 more minutes.",
+          "Both count."
+        ]
+      }
+    },
+    "doneWhen": "The timer rang, or two minutes passed, and you did the first action.",
+    "timer": { "offered": true, "minutes": { "quick": 2, "full": 8 } },
+    "safety": null
+  },
+  "oas-t3-time-and-finish": {
+    "title": "Pick a time and a finish line",
+    "goal": "Pick a ten-minute window and write what \"done\" will look like.",
+    "why": "A time and a finish line make a task findable.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Pick a time and a finish",
+        "minutes": 3,
+        "steps": [
+          "Pick a ten-minute window, for example \"after lunch\" or \"9:20 tonight\".",
+          "Finish this sentence: \"Done means ___.\"",
+          "Write the time and the finish line on one line."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Add your first action",
+        "minutes": 6,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "Then write your first action for that window.",
+          "For example: \"Open the file and type one heading.\""
+        ]
+      }
+    },
+    "doneWhen": "A time and a finish line are written down.",
+    "timer": { "offered": true, "minutes": { "quick": 3, "full": 6 } },
+    "safety": null
+  },
+  "oas-t4-one-distraction": {
+    "title": "Put one distraction out of reach",
+    "goal": "Put one distraction out of easy reach, then start your ten-minute window.",
+    "why": "Distractions do not need to be destroyed. They need somewhere else to be.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Move one distraction",
+        "minutes": 2,
+        "steps": [
+          "Pick one distraction: the phone, a tab, an app.",
+          "Move it: another room, a drawer, or face down out of sight.",
+          "Start your window from chapter 3."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Clear the space around it",
+        "minutes": 5,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "Close extra tabs, mute one app, and clear your work surface.",
+          "Leave only the task on it."
+        ]
+      }
+    },
+    "doneWhen": "The distraction is out of reach and you have started your window.",
+    "timer": { "offered": true, "minutes": { "quick": 2, "full": 5 } },
+    "safety": "Not while driving or walking."
+  },
+  "oas-t5-good-enough": {
+    "title": "A good-enough version",
+    "goal": "Make or send a \"good enough\" version of the smallest piece of your task.",
+    "why": "Perfect is the thing that keeps it unfinished. Enough is yours.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Make one plain piece",
+        "minutes": 5,
+        "steps": [
+          "Choose the smallest piece: a paragraph, a reply, one shelf.",
+          "Do it to \"good enough\", not perfect.",
+          "Stop when the timer rings, even if you could do more."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Put the piece in place",
+        "minutes": 10,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "Then put the piece where it belongs: send it, save it, place it.",
+          "Stop there."
+        ]
+      }
+    },
+    "doneWhen": "A good-enough piece exists and you have stopped.",
+    "timer": { "offered": true, "minutes": { "quick": 5, "full": 10 } },
+    "safety": "Do not send anything personal or sensitive to another person as part of this game."
+  },
+  "oas-t6-one-thing-back": {
+    "title": "One small thing back",
+    "goal": "Restart something you dropped with one small action of about two to seven minutes.",
+    "why": "Coming back is one small thing, not a leap. You do not need to catch up.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Do the smallest action",
+        "minutes": 2,
+        "steps": [
+          "Pick the thing you dropped, or the task from Monday.",
+          "Do the smallest first action: open it, or write one line.",
+          "Stop there. That is today's thing."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Stay a few more minutes",
+        "minutes": 7,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "Then continue for up to 5 more minutes.",
+          "Do not try to make up missed time."
+        ]
+      }
+    },
+    "doneWhen": "You did one small action on something you had dropped.",
+    "timer": { "offered": true, "minutes": { "quick": 2, "full": 7 } },
+    "safety": "If the thing you dropped is no longer worth doing, choose a different small thing. That is allowed."
+  },
+  "oas-t7-forward-today": {
+    "title": "Take it forward today",
+    "goal": "Take your task, or its next visible step, forward today, and decide where it stands.",
+    "why": "The week is not about finishing everything. It is about not leaving it where it was.",
+    "paths": {
+      "quick": {
+        "label": "Quick step",
+        "summary": "Move it to done enough",
+        "minutes": 5,
+        "steps": [
+          "Open the task.",
+          "Set a 5-minute timer.",
+          "Move it to \"done enough\" for today."
+        ]
+      },
+      "full": {
+        "label": "Full step",
+        "summary": "Take the next step up",
+        "minutes": 10,
+        "bonusXp": 10,
+        "steps": [
+          "Do the quick steps.",
+          "Then take the next step up and finish it.",
+          "Or stop at 10 minutes. Both are enough."
+        ]
+      }
+    },
+    "doneWhen": "The task moved forward today, and you decided where it stands.",
+    "timer": { "offered": true, "minutes": { "quick": 5, "full": 10 } },
+    "safety": null
+  }
+}

@@ -8,8 +8,8 @@ Project Evolve is a premium, mobile-first, story-driven personal development app
 
 | Item | Value |
 | --- | --- |
-| Phase | Phase 0 — planning only |
-| App code | None yet (Phase 1 starts after this package is approved) |
+| Phase | Phase 0 — planning (Phase 1 app is now built; see root README) |
+| App code | Phase 1 — playable story, offline PWA |
 | First story | *Open at Seven* — 7 days, overcoming procrastination |
 | Target platform | Installable offline-first web app (PWA), low-end Android first |
 | Runtime stack | Vanilla JavaScript, HTML and CSS. No framework, no build step |

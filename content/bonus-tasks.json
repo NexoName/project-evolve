@@ -1,0 +1,12 @@
+{
+  "b1": { "title": "Tomorrow's first step", "task": "Write the first action you will take tomorrow, in one sentence.", "minutes": 2, "xp": 10 },
+  "b2": { "title": "One square", "task": "Put away one small thing in front of you.", "minutes": 2, "xp": 10 },
+  "b3": { "title": "Two-minute reset", "task": "Set a 2-minute timer and clear one surface.", "minutes": 3, "xp": 10 },
+  "b4": { "title": "One less ping", "task": "Mute one group or app for the next hour.", "minutes": 2, "xp": 10 },
+  "b5": { "title": "Say it in one line", "task": "Rewrite one pending task as a single small action.", "minutes": 3, "xp": 10 },
+  "b6": { "title": "Look up", "task": "Stand up and look at something far away for half a minute.", "minutes": 2, "xp": 10 },
+  "b7": { "title": "One line for today", "task": "Write one sentence about what went well today.", "minutes": 2, "xp": 10 },
+  "b8": { "title": "Close a loop", "task": "Send the one short message you have been delaying.", "minutes": 3, "xp": 10 },
+  "b9": { "title": "Lay it out", "task": "Put the one thing you need tomorrow where you will see it.", "minutes": 2, "xp": 10 },
+  "b10": { "title": "Enough for today", "task": "Pick one thing and decide it is good enough to stop.", "minutes": 2, "xp": 10 }
+}

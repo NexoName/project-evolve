@@ -1,0 +1,145 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 1,
+  "contentVersion": 1,
+  "title": "Right After This Cup",
+  "nodes": [
+    {
+      "id": "oas-c1-01",
+      "type": "scene",
+      "lines": [
+        "Fern Street Books is narrow and warm. It is Monday, and the shop is closed. Nora is behind the counter, pouring two cups of tea."
+      ]
+    },
+    {
+      "id": "oas-c1-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "You came. Good. Sit. The chair by the window is the only one that doesn't wobble."
+      ]
+    },
+    {
+      "id": "oas-c1-03",
+      "type": "scene",
+      "lines": [
+        "On the door to the back room, an index card is taped up in handwriting: Almost ready."
+      ]
+    },
+    {
+      "id": "oas-c1-04",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "That card's been there since April. The sign that's meant to hang out front is behind the door. It's been leaning there for three weeks."
+      ]
+    },
+    {
+      "id": "oas-c1-05",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Saturday. Seven o'clock. I want to open the back room for an hour. Tea, chairs, quiet reading. No phones. Six people would be plenty."
+      ]
+    },
+    {
+      "id": "oas-c1-06",
+      "type": "scene",
+      "lines": [
+        "She takes a sip of tea and looks at the sign behind the door."
+      ]
+    },
+    {
+      "id": "oas-c1-07",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I'll hang it right after this cup. I've said that most days since the tenth."
+      ]
+    },
+    {
+      "id": "oas-c1-08",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "You came to help me. But you've got one too, haven't you. The thing you keep not doing."
+      ]
+    },
+    {
+      "id": "oas-c1-09",
+      "type": "choice",
+      "speaker": "Nora",
+      "prompt": "Go on. What's the thing?",
+      "options": [
+        {
+          "id": "a",
+          "label": "I'll get to it when work calms down.",
+          "flag": { "name": "ch1", "value": "later" },
+          "reply": [
+            "I said that in March. Work didn't calm down. I'm still here. The sign's still over there."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Honestly? I don't know where to start.",
+          "flag": { "name": "ch1", "value": "lost" },
+          "reply": [
+            "That's the whole thing, isn't it. It's never one big problem. It's just... no first step."
+          ]
+        },
+        {
+          "id": "c",
+          "label": "I don't want to do it. That's all.",
+          "flag": { "name": "ch1", "value": "unwilling" },
+          "reply": [
+            "Good. Honest. I don't want to do mine either."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c1-10",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Write it down. One line. Not in your head. It's too crowded in there."
+      ]
+    },
+    {
+      "id": "oas-c1-11",
+      "type": "task",
+      "taskId": "oas-t1-name-the-task"
+    },
+    {
+      "id": "oas-c1-12",
+      "type": "scene",
+      "lines": [
+        "You write one line. It looks smaller on paper. Nora opens a small notebook on the counter and writes a line of her own."
+      ]
+    },
+    {
+      "id": "oas-c1-13",
+      "type": "reward",
+      "note": "oas-note-1",
+      "lines": []
+    },
+    {
+      "id": "oas-c1-14",
+      "type": "reflection",
+      "prompts": [
+        "What usually happens right before you put this off?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c1-15",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Right. I'll hang the sign tomorrow. Right after this cup.",
+        "It's empty. Tomorrow, then."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "storyId": "open-at-seven",
+  "chapter": 7,
+  "contentVersion": 1,
+  "title": "Open at Seven",
+  "nodes": [
+    {
+      "id": "oas-c7-01",
+      "type": "scene",
+      "lines": [
+        "Ten to seven. Six chairs. Two small tables. The poster is taped in the window and the kettle is starting to make its noise. The crooked A is on the shelf, where it has been all along."
+      ]
+    },
+    {
+      "id": "oas-c7-02",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "I'm nervous. It's a reading hour, not a wedding."
+      ]
+    },
+    {
+      "id": "oas-c7-03",
+      "type": "choice",
+      "speaker": "Nora",
+      "prompt": "Before I unlock it. What do you want to leave behind when you walk out tonight?",
+      "options": [
+        {
+          "id": "a",
+          "label": "The feeling that I'm behind.",
+          "flag": { "name": "ch7", "value": "behind" },
+          "reply": [
+            "You're not behind. You're here. Tonight, that's what on time looks like."
+          ]
+        },
+        {
+          "id": "b",
+          "label": "The idea that it has to be perfect.",
+          "flag": { "name": "ch7", "value": "perfect" },
+          "reply": [
+            "I lettered one crooked A this week. Nobody's noticed it. Well. You noticed."
+          ]
+        },
+        {
+          "id": "c",
+          "label": "The idea that I always stop.",
+          "flag": { "name": "ch7", "value": "always-stops" },
+          "reply": [
+            "You stopped. Then you came back. That's a different thing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oas-c7-04",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        { "text": "You said 'when work calms down'. It didn't calm down. You still wrote the line.", "when": { "flag": "ch1", "equals": "later" } },
+        { "text": "You said you didn't know where to start. Then you found the first line.", "when": { "flag": "ch1", "equals": "lost" } },
+        { "text": "You said you didn't want to. You did it anyway. I'd say that counts extra.", "when": { "flag": "ch1", "equals": "unwilling" } },
+        { "text": "Small, you said. Something you can't fail at. You were right.", "when": { "flag": "ch2", "equals": "small" } },
+        { "text": "You wanted to do all of it at once. Then you did one box at a time. That worked better.", "when": { "flag": "ch2", "equals": "all" } },
+        { "text": "Thinking first, you said. You did plenty of thinking. Then two minutes anyway.", "when": { "flag": "ch2", "equals": "think" } },
+        { "text": "Two shelves, Thursday at 6:30. The clock didn't mind being told.", "when": { "flag": "ch3", "equals": "window" } },
+        { "text": "You said 'soon' first. 'Soon' didn't work here. We needed a Thursday.", "when": { "flag": "ch3", "equals": "soon" } },
+        { "text": "You asked what I thought. You already knew. You said it out loud.", "when": { "flag": "ch3", "equals": "ask" } },
+        { "text": "You told me the truth about the phone. I needed to hear it.", "when": { "flag": "ch4", "equals": "honest" } },
+        { "text": "The phone went in the drawer for ten minutes. Ten minutes felt like ten minutes.", "when": { "flag": "ch4", "equals": "drawer" } },
+        { "text": "You said to ignore it. I couldn't. So the drawer did the work.", "when": { "flag": "ch4", "equals": "ignore" } },
+        { "text": "It's a bookshop, not an exam. I've thought about that all week.", "when": { "flag": "ch5", "equals": "enough" } },
+        { "text": "You said to fix the A if it bothered me. It bothered me. Anyway. It's up.", "when": { "flag": "ch5", "equals": "again" } },
+        { "text": "You asked if anyone would notice. Nobody has.", "when": { "flag": "ch5", "equals": "notice" } },
+        { "text": "Just the chairs, you said. Just the chairs got us to seven o'clock.", "when": { "flag": "ch6", "equals": "chairs" } },
+        { "text": "You wanted the whole room in three hours. I couldn't. One thing was enough.", "when": { "flag": "ch6", "equals": "rush" } },
+        { "text": "You asked if it was worth doing. I've asked myself that for a year. Tonight answers it.", "when": { "flag": "ch6", "equals": "doubt" } },
+        { "text": "You said you felt behind. Look around. This is what on time looks like.", "when": { "flag": "ch7", "equals": "behind" } },
+        { "text": "You came in wanting it perfect. It's a crooked A and six people. It's good.", "when": { "flag": "ch7", "equals": "perfect" } },
+        { "text": "You said you always stop. You stopped. Then you came back six times.", "when": { "flag": "ch7", "equals": "always-stops" } }
+      ]
+    },
+    {
+      "id": "oas-c7-05",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "One more thing first. Not the whole job. Just where it stands today."
+      ]
+    },
+    {
+      "id": "oas-c7-06",
+      "type": "task",
+      "taskId": "oas-t7-forward-today"
+    },
+    {
+      "id": "oas-c7-07",
+      "type": "scene",
+      "lines": [
+        "At seven she turns the key. A woman comes in with rain on her coat and asks if this is the quiet thing. By a quarter past, there are six people."
+      ]
+    },
+    {
+      "id": "oas-c7-08",
+      "type": "scene",
+      "lines": [
+        "Someone asks where to put her phone. Nora points to the basket by the door. The phone goes in. Then the hour is pages, and cups, and the radiator ticking."
+      ]
+    },
+    {
+      "id": "oas-c7-09",
+      "type": "scene",
+      "lines": [
+        "At eight, people leave slowly. The woman in the wet coat says, \"Same time next week?\" Nora says, \"Every Saturday. Seven.\" Nobody asked if the labels were straight."
+      ]
+    },
+    {
+      "id": "oas-c7-10",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "Six people."
+      ]
+    },
+    {
+      "id": "oas-c7-11",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "You came in on Monday to help me hang a sign. You kept coming back. What happened to your thing?"
+      ]
+    },
+    {
+      "id": "oas-c7-12",
+      "type": "scene",
+      "lines": [
+        "You tell her. It moved this week. It might not be finished. It moved."
+      ]
+    },
+    {
+      "id": "oas-c7-13",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        "That counts. That's the only thing that ever counted."
+      ]
+    },
+    {
+      "id": "oas-c7-14",
+      "type": "scene",
+      "lines": [
+        "She writes the last line in the notebook and closes it."
+      ]
+    },
+    {
+      "id": "oas-c7-15",
+      "type": "speaker",
+      "speaker": "Nora",
+      "lines": [
+        { "text": "{name}, night. Same time next Saturday?", "when": { "playerName": true } },
+        { "text": "Night. Same time next Saturday?", "when": { "playerName": false } }
+      ]
+    },
+    {
+      "id": "oas-c7-16",
+      "type": "reward",
+      "note": "oas-note-7",
+      "lines": []
+    },
+    {
+      "id": "oas-c7-17",
+      "type": "reflection",
+      "prompts": [
+        "What did you learn about how you start?",
+        "What is the next small step after today?"
+      ],
+      "hint": "One real sentence is enough.",
+      "xp": 15
+    },
+    {
+      "id": "oas-c7-18",
+      "type": "end",
+      "title": "Open at Seven — complete",
+      "lines": []
+    }
+  ]
+}

@@ -306,7 +306,7 @@ engine.saveReflection(save, storyId, chapterNumber, answers) -> { save, view }
 { kind: "task", taskId: "oas-t1-name-the-task", done: false, defaultPath: "quick" }
 { kind: "reflection", prompts: ["…"], hint: "…", answers: {}, saved: false }
 { kind: "reward", note: {…}, xpGained: 60, levelUp: { level: 2, title: "Warming Up" } | null, lines: [...] }
-{ kind: "end", title: "Open at Seven", chaptersDone: 7, totalChapters: 7, xp: 815, momentum: 7, best: 7 }
+{ kind: "end", title: "Open at Seven — complete", chaptersDone: 7, totalChapters: 7, xp: 675, momentum: 7, best: 7 }
 { kind: "error", title: "…", message: "…", retry: true }
 ```
 
@@ -428,7 +428,7 @@ evaluateMomentum(momentum, today /* "YYYY-MM-DD" local */)
 
 | Layer | How | What |
 | --- | --- | --- |
-| Rules | `node --test tests/rules.test.mjs` | Level thresholds, level-up detection, momentum same-day/next-day/gap/rest-day/clock-back, milestone XP, welcome-back XP, total XP (505 vs 815), no negative XP |
+| Rules | `node --test tests/rules.test.mjs` | Level thresholds, level-up detection, momentum same-day/next-day/gap/rest-day/clock-back, milestone XP, welcome-back XP, total XP (500 vs 675), no negative XP |
 | Engine | `node --test tests/engine.test.mjs` | Node traversal, choice sets flag and shows reply, task stops traversal, complete → reward then reflection, replay skips task, conditional lines filtered, missing node id errors cleanly, reflection save is idempotent |
 | Content | `tools/validate-content.mjs` | Schema, references, durations, IDs |
 | Manual device checks | Checklist in `development-roadmap.md` §7 | Offline, install, keyboard, TalkBack, 320px reflow, 130% text, reduced motion, midnight rollover (change device date), save in private mode |
